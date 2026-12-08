@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+opencv-python
+matplotlib
+pyarrow
+joblib
+scikit-learn
+torch
+torchvision
+python-pptx

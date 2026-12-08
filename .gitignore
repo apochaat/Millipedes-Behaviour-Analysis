@@ -1,0 +1,9 @@
+# data and outputs stay out of the repository
+results/
+data/labelling/
+*.avi
+*.mp4
+*.log
+# Python
+__pycache__/
+.venv/
